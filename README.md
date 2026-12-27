@@ -1,4 +1,4 @@
-![I automate finance work with data and AI](banner.svg)
+[![I automate finance work with data and AI](banner.svg)](https://jaterub.github.io)
 
 Finance professional who builds: data models, automation and AI agents that people in finance can check and trust.
 
