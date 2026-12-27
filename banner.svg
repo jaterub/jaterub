@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="I automate finance work with data and AI"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#23282d"/><stop offset="1" stop-color="#4a5663"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".42"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient></defs><rect width="1000" height="270" rx="26" fill="url(#a)"/><g fill="url(#b)" stroke="#fff" stroke-opacity=".45"><circle cx="800" cy="118" r="88"/><circle cx="912" cy="196" r="52"/><circle cx="694" cy="212" r="38"/></g><g fill="#f4f6f8" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-weight="650" font-size="50" letter-spacing="-1.2"><text x="44" y="124">I automate finance work</text><text x="44" y="184">with data and AI</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Finance Transformation: AI, Data &amp; Automation">
+<defs>
+<radialGradient id="a" cx=".9" cy="0" r=".9"><stop stop-color="#4a5663"/><stop offset="1" stop-color="#1c2024"/></radialGradient>
+<radialGradient id="m" cx=".5" cy=".5" r=".5"><stop stop-color="#93efcb" stop-opacity=".3"/><stop offset="1" stop-color="#93efcb" stop-opacity="0"/></radialGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".24"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".14"/></linearGradient>
+<linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="300" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="300" fill="url(#a)"/>
+<ellipse cx="800" cy="170" rx="260" ry="190" fill="url(#m)"/>
+<g fill="url(#b)" stroke="#fff" stroke-opacity=".32"><circle cx="884" cy="86" r="72"/><circle cx="700" cy="232" r="46"/></g>
+<circle cx="925" cy="238" r="30" fill="url(#b)" stroke="#93efcb" stroke-width="2"/>
+<ellipse cx="862" cy="38" rx="30" ry="11" fill="url(#h)" transform="rotate(-20 862 38)"/><ellipse cx="686" cy="203" rx="18" ry="7" fill="url(#h)" transform="rotate(-20 686 203)"/>
+<rect x="660" y="105" width="270" height="90" rx="45" fill="#2a3037" fill-opacity=".88" stroke="#fff" stroke-opacity=".38"/>
+<g transform="translate(705 150)"><circle r="33" fill="#ffffff" fill-opacity="0.1"/><g fill="none" stroke="#93efcb" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 15V3M-5 15V-6M5 15V-1M15 15V-15"/></g></g><g transform="translate(795 150)"><circle r="33" fill="#93efcb" fill-opacity="1"/><g fill="none" stroke="#10241c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0-17C2-5 5-2 17 0 5 2 2 5 0 17-2 5-5 2-17 0-5-2-2-5 0-17Z"/><path d="M14-17v8M10-13h8"/></g></g><g transform="translate(885 150)"><circle r="33" fill="#ffffff" fill-opacity="0.1"/><g fill="none" stroke="#93efcb" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15-6A16 16 0 0 0-14-7M-15 6A16 16 0 0 0 14 7"/><path d="M16-16V-5H5M-16 16V5H-5"/></g></g>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<g fill="#f4f6f8" font-weight="650" font-size="50" letter-spacing="-1.2"><text x="48" y="112">Finance Transformation</text></g>
+<text x="48" y="168" fill="#93efcb" font-weight="650" font-size="50" letter-spacing="-1.2">AI, Data &amp; Automation</text>
+<text x="48" y="240" fill="#cbd3da" font-size="22">Models, robots and agents that finance can check</text>
+</g></g></svg>
